@@ -4,6 +4,8 @@
 
 El análisis para el proyecto requerido constara de la metodología incremental, en base a esto se plantea el siguiente problema: “Como es de su conocimiento al ir a juegos de feria se debe comprar en cada juego el ingreso o en otras se compra un paquete de tickets y se puede accedes a cierto número de juegos. Pero se tiene un parque que ya no quiere utilizar efectivo, en su lugar quiere utilizar una aplicación que funcione como una billetera electrónica.” Por este motivo se consideró utilizar el análisis incremental para poder desarrollar el proyecto en un lapso de 3 meses como requerimiento mínimo partiendo de la siguiente premisa: “Usted tiene un equipo de 5 personas con las cuales deberá de desarrollar en un tiempo de 3 meses”.
 
+![](https://github.com/Josemaaya/ExamenFinal/blob/main/Anexos/Modelo.jpg)
+
 **Ventajas del método:**
 
 - Utilizando el modelo incremental, debido a la realización de parte de la función, reduce el tiempo de desarrollo inicial. 
